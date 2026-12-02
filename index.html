@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>杰6899 · 入口</title>
+<style>
+  :root{
+    --bg:#0b0d12; --card:#151922; --line:#222836;
+    --text:#e8ecf3; --dim:#8b95a7;
+  }
+  *{box-sizing:border-box}
+  body{
+    margin:0; min-height:100vh; background:
+      radial-gradient(900px 500px at 80% -10%, #1b2a4a 0%, transparent 60%),
+      radial-gradient(700px 400px at 0% 100%, #17202f 0%, transparent 65%),
+      var(--bg);
+    color:var(--text);
+    font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif;
+    display:flex; align-items:center; justify-content:center; padding:32px 18px;
+  }
+  .wrap{width:100%; max-width:520px}
+  h1{font-size:22px; margin:0 0 6px; letter-spacing:.5px}
+  .sub{color:var(--dim); font-size:13px; margin-bottom:26px}
+  a.item{
+    display:flex; align-items:center; gap:14px;
+    padding:16px 18px; margin-bottom:12px;
+    background:var(--card); border:1px solid var(--line); border-radius:14px;
+    text-decoration:none; color:inherit; transition:.18s ease;
+  }
+  a.item:hover{border-color:#33415c; transform:translateY(-1px); background:#181d28}
+  .ico{width:34px;height:34px;flex:0 0 34px;border-radius:10px;background:#1e2534;display:grid;place-items:center;font-size:16px}
+  .t{font-size:15px; font-weight:600}
+  .d{font-size:12px; color:var(--dim); margin-top:3px; word-break:break-all}
+  footer{margin-top:26px; color:#5d6675; font-size:12px; text-align:center; line-height:1.8}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <h1>杰6899 · 入口</h1>
+  <div class="sub">一个页放全部入口，不用记长地址</div>
+
+  <a class="item" href="https://chrisehsing91.github.io/net-notes/">
+    <div class="ico">📘</div>
+    <div>
+      <div class="t">网络手册 · 手机速查</div>
+      <div class="d">chrisehsing91.github.io/net-notes</div>
+    </div>
+  </a>
+
+  <a class="item" href="https://github.com/chrisehsing91/net-notes">
+    <div class="ico">🐙</div>
+    <div>
+      <div class="t">GitHub · net-notes</div>
+      <div class="d">公开库，Pages 源</div>
+    </div>
+  </a>
+
+  <a class="item" href="https://x.com/maoliu_canto_hk">
+    <div class="ico">𝕏</div>
+    <div>
+      <div class="t">X</div>
+      <div class="d">@maoliu_canto_hk</div>
+    </div>
+  </a>
+
+  <footer>
+    jinsihou6891.ccwu.cc<br>
+    托管于 GitHub Pages
+  </footer>
+</div>
+</body>
+</html>
